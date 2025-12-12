@@ -1,0 +1,14 @@
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/bin/Debug/net10.0/CompareCorrespondingElements
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/bin/Debug/net10.0/CompareCorrespondingElements.deps.json
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/bin/Debug/net10.0/CompareCorrespondingElements.runtimeconfig.json
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/bin/Debug/net10.0/CompareCorrespondingElements.dll
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/bin/Debug/net10.0/CompareCorrespondingElements.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.AssemblyInfoInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.AssemblyInfo.cs
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.csproj.CoreCompileInputs.cache
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.dll
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/refint/CompareCorrespondingElements.dll
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.pdb
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/CompareCorrespondingElements.genruntimeconfig.cache
+/Users/mac/Documents/Portfolio/Backend/C#/CompareCorrespondingElements/CompareCorrespondingElements/obj/Debug/net10.0/ref/CompareCorrespondingElements.dll
